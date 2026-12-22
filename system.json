@@ -12,7 +12,36 @@
     "author": "Thorin Tabor",
     "esmodules": ["dist/sos2e.js"],
     "styles": [],
-    "packs": [],
+    "packs": [
+        {
+            "name": "consequences",
+            "label": "Consequences",
+            "system": "sos2e",
+            "path": "saga-machine/packs/consequences",
+            "type": "Item"
+        },
+        {
+            "name": "skills",
+            "label": "General Skills",
+            "system": "sos2e",
+            "path": "saga-machine/packs/skills",
+            "type": "Item"
+        },
+        {
+            "name": "sos",
+            "label": "Shadows Over Sol Items",
+            "system": "sos2e",
+            "path": "saga-machine/packs/sos",
+            "type": "Item"
+        },
+        {
+            "name": "sos-tables",
+            "label": "Shadows Over Sol Tables",
+            "system": "sos2e",
+            "path": "saga-machine/packs/sos-tables",
+            "type": "RollTable"
+        }
+    ],
     "socket": true,
     "gridDistance": 1,
     "gridUnits": "m",
