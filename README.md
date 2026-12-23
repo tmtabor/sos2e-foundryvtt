@@ -1,7 +1,7 @@
 # The Official *Shadows Over Sol 2e* Game System for Foundry Virtual Tabletop
 *by Tab Creations LLC*
 
-![Supported Foundry VTT versions](https://img.shields.io/badge/FoundryVTT%20Compatibility-V13-orange)
+![Supported Foundry VTT versions](https://img.shields.io/badge/FoundryVTT%20Compatibility-V14-orange)
 ![Latest Release](https://img.shields.io/github/v/release/tmtabor/sos2e-foundryvtt?label=Latest%20Version)
 
 <!-- <a href="https://www.tabcreations.com/shadows-over-sol/" target="_BLANK"><img src="https://www.tabcreations.com/media/uploads/sos/sos-2e-logo.png" alt="Shadows Over Sol Logo" width="400"/></a> -->
